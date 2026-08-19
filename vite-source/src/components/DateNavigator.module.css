@@ -1,0 +1,160 @@
+.dateNav {
+  display: flex;
+  align-items: center;
+  gap: 1px;
+  background: #f9fafb;
+  border: 1px solid #e5e7eb;
+  border-radius: 4px;
+  padding: 2px;
+}
+
+.navButton {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 24px;
+  height: 24px;
+  border: none;
+  background: transparent;
+  color: #9ca3af;
+  cursor: pointer;
+  border-radius: 3px;
+  transition: all 0.15s ease;
+}
+
+.navButton:hover {
+  background: #ffffff;
+  color: #1e40af;
+}
+
+.navButton svg {
+  width: 14px;
+  height: 14px;
+}
+
+.dateSelector {
+  position: relative;
+}
+
+.dateButton {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  padding: 3px 8px;
+  border: none;
+  background: #ffffff;
+  color: #374151;
+  font-size: 0.72rem;
+  font-weight: 500;
+  cursor: pointer;
+  border-radius: 3px;
+  transition: all 0.15s ease;
+  white-space: nowrap;
+}
+
+.dateButton:hover {
+  background: #f3f4f6;
+}
+
+.calendarIcon {
+  color: #6b7280;
+  width: 12px;
+  height: 12px;
+  flex-shrink: 0;
+}
+
+.dateText {
+  font-family: 'Inter', system-ui, sans-serif;
+}
+
+.calendarPopover {
+  position: absolute;
+  top: calc(100% + 8px);
+  left: 50%;
+  transform: translateX(-50%);
+  z-index: 100;
+  background: white;
+  border-radius: 6px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+  padding: 12px;
+  border: 1px solid #e5e7eb;
+}
+
+.dateInput {
+  border: 1px solid #d1d5db;
+  border-radius: 4px;
+  padding: 8px 12px;
+  font-size: 0.9rem;
+  color: #111827;
+  background: white;
+  cursor: pointer;
+}
+
+.dateInput:focus {
+  outline: none;
+  border-color: #1e40af;
+  box-shadow: 0 0 0 2px rgba(30, 64, 175, 0.1);
+}
+
+.todayButton {
+  padding: 3px 8px;
+  border: none;
+  background: #1e40af;
+  color: white;
+  font-size: 0.65rem;
+  font-weight: 500;
+  letter-spacing: 0.2px;
+  cursor: pointer;
+  border-radius: 3px;
+  transition: all 0.15s ease;
+  white-space: nowrap;
+}
+
+.todayButton:hover {
+  background: #1e3a8a;
+}
+
+/* Mobile responsive */
+@media (max-width: 768px) {
+  .dateNav {
+    gap: 1px;
+    padding: 1px;
+  }
+
+  .navButton {
+    width: 22px;
+    height: 22px;
+  }
+
+  .navButton svg {
+    width: 12px;
+    height: 12px;
+  }
+
+  .dateButton {
+    padding: 2px 5px;
+    font-size: 0.68rem;
+    gap: 2px;
+  }
+
+  .calendarIcon {
+    width: 11px;
+    height: 11px;
+  }
+
+  .todayButton {
+    padding: 2px 5px;
+    font-size: 0.6rem;
+    letter-spacing: 0.1px;
+  }
+}
+
+@media (max-width: 480px) {
+  .dateText {
+    display: none;
+  }
+
+  .dateButton {
+    padding: 3px;
+  }
+}
