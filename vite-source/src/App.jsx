@@ -320,7 +320,7 @@ export default function UIPreviewHubPage() {
   const [isCustomizerOpen, setIsCustomizerOpen] = useState(true);
   const [exportStack, setExportStack] = useState('react');
   const [iconPack, setIconPack] = useState('lucide');
-  const [targetModuleName, setTargetModuleName] = useState('src/app/usr/ict/mapping/page.js');
+  const [targetModuleName, setTargetModuleName] = useState('');
   const [toastMessage, setToastMessage] = useState('');
   const [copiedSection, setCopiedSection] = useState('');
   const [activeModal, setActiveModal] = useState(null);
