@@ -130,7 +130,7 @@ Please use the Table component (./components/Table) with the props and cell form
   searchable={${nt}}
   pagination={${it}}
   pageSize={${ot}}
-/>`},[R,pe,oe,P,oi.family,ve,be,De,F,Ae,Re,He,We,Ke,Je,Xe,Qe,et,nt,it,ot]),Di=(0,_.useMemo)(()=>`Please create / update the Pagination component for [${c}] with these specifications:
+/>`},[R,pe,oe,P,oi.family,ve,be,De,F,Ae,Re,He,We,Ke,Je,Xe,Qe,et,nt,it,ot]),Di=(0,_.useMemo)(()=>`Please create / update the Pagination component${c?` for [`+c+`]`:``} with these specifications:
 - Component: Pagination (./components/Pagination)
 - Pagination Style: paginationStyle="${bt}" (${le.find(e=>e.id===bt)?.label||`Pills`})
 - Color Scheme: ${si.name} (${si.primary})
@@ -162,7 +162,7 @@ Please use the Table component (./components/Table) with the props and cell form
   showFirstLast={${Ft}}
   showJumpTo={${Lt}}
   showNumbers={${zt}}
-/>`,[Tt,Dt,kt,bt,ct,z,I,ft,mt,Nt,jt,Ft,Lt,zt]),ki=(0,_.useMemo)(()=>{let e=Sn===`none`?`No icon`:`Icon "${j[Sn]}" next to text`;return`Please create / update the Button component for [${c}] with these specifications:
+/>`,[Tt,Dt,kt,bt,ct,z,I,ft,mt,Nt,jt,Ft,Lt,zt]),ki=(0,_.useMemo)(()=>{let e=Sn===`none`?`No icon`:`Icon "${j[Sn]}" next to text`;return`Please create / update the Button component${c?` for [`+c+`]`:``} with these specifications:
 - Component: Button (./components/Button)
 - Variant: "${mn}"
 - Size: "${gn}" (${gn===`sm`?`Compact 30px`:gn===`lg`?`Large 40px`:`Standard 35px`})
@@ -182,7 +182,7 @@ Please use the Table component (./components/Table) with the props and cell form
   disabled={true}`:``}
 >
   ${wn}
-</Button>`},[mn,gn,tn,on,cn,li,Sn,vn,bn,wn]),H=(0,_.useMemo)(()=>`Please create / update the 3-Part Card component for [${c}] with these specifications:
+</Button>`},[mn,gn,tn,on,cn,li,Sn,vn,bn,wn]),H=(0,_.useMemo)(()=>`Please create / update the 3-Part Card component${c?` for [`+c+`]`:``} with these specifications:
 - Component: Card (./components/Card)
 - Color Scheme: ${ui.name} (${ui.primary})
 - Theme Mode: ${di?`Dark Mode (theme="dark")`:`Light Mode (theme="light")`}
@@ -208,7 +208,7 @@ Please use the Table component (./components/Table) with the props and cell form
   }
 >
   <div>Card body content goes here...</div>
-</Card>`,[di,En,Rn,An,Mn,Bn,Hn,ui.headerVibrant]),ji=(0,_.useMemo)(()=>{let e=A.find(e=>e.id===nr)?.name||`Option 1`;return`Please create / update the Modal & Dialog component for [${c}] with these specifications:
+</Card>`,[di,En,Rn,An,Mn,Bn,Hn,ui.headerVibrant]),ji=(0,_.useMemo)(()=>{let e=A.find(e=>e.id===nr)?.name||`Option 1`;return`Please create / update the Modal & Dialog component${c?` for [`+c+`]`:``} with these specifications:
 - Component: Modal (./components/Modal)
 - Modal Style: ${e} (modalStyle="${nr}")
 - Color Scheme: ${fi.name} (${fi.primary})
@@ -234,7 +234,7 @@ Please use the Table component (./components/Table) with the props and cell form
   }
 >
   <div>Modal form fields go here...</div>
-</Modal>`,[ir,B,Wn,nr]),Ni=(0,_.useMemo)(()=>{let e=ue.find(e=>e.id===Sr)||ue[0],t={xs:`Extra Small / Ala-Toast Pill (0.70rem)`,sm:`Small (0.74rem)`,md:`Standard (0.78rem)`,lg:`Spacious Banner (0.86rem)`}[br]||`Toast`;return`Please create / update the Alert, Notification Banner & Toast component for [${c}] with these specifications:
+</Modal>`,[ir,B,Wn,nr]),Ni=(0,_.useMemo)(()=>{let e=ue.find(e=>e.id===Sr)||ue[0],t={xs:`Extra Small / Ala-Toast Pill (0.70rem)`,sm:`Small (0.74rem)`,md:`Standard (0.78rem)`,lg:`Spacious Banner (0.86rem)`}[br]||`Toast`;return`Please create / update the Alert, Notification Banner & Toast component${c?` for [`+c+`]`:``} with these specifications:
 - Component: Alert (./components/Alert)
 - Layout / Style: alertStyle="${Sr}" (${e.label} - ${e.desc})
 - Banner / Toast Size: size="${br}" (${t})
@@ -255,14 +255,14 @@ Please use the Table component (./components/Table) with the props and cell form
   shadow="${fr}"
 >
   ${Or}
-</Alert>`},[vr,br,Sr,Er,wr,mi,or,ur,fr,Or]),Fi=(0,_.useMemo)(()=>`Please create / update the Sidebar Navigation component for [${c}]:
+</Alert>`},[vr,br,Sr,Er,wr,mi,or,ur,fr,Or]),Fi=(0,_.useMemo)(()=>`Please create / update the Sidebar Navigation component${c?` for [`+c+`]`:``}:
 - Component: Sidebar (./components/Sidebar)
 - Color Scheme: ${hi.name} (${hi.primary})
 - Theme Mode: ${gi?`Dark Mode (theme="dark")`:`Light Mode (theme="light")`}
 - Features: Compact collapse toggle, badge counters, active indicator line (${hi.primary}), and bottom user profile card.`,[c,hi,gi]),Ii=(0,_.useMemo)(()=>`<Sidebar
   scheme="${Ir}"
   theme="${gi?`dark`:`light`}"
-/>`,[Ir,gi]),Li=(0,_.useMemo)(()=>`Please create / update the System Footer component (./components/Footer) for [${c}]:
+/>`,[Ir,gi]),Li=(0,_.useMemo)(()=>`Please create / update the System Footer component (./components/Footer)${c?` for [`+c+`]`:``}:
 - Color Scheme: ${_i.name} (${_i.primary})
 - Theme Mode: ${vi?`Dark Mode (theme="dark")`:`Light Mode (theme="light")`}`,[c,_i,vi]),Ri=(0,_.useMemo)(()=>`<Footer
   scheme="${Jr}"

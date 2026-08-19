@@ -698,7 +698,7 @@ Please use the Table component (./components/Table) with the props and cell form
 
   // 2. Pagination Prompt & JSX
   const compiledPaginationPrompt = useMemo(() => {
-    return `Please create / update the Pagination component for [${targetModuleName}] with these specifications:
+    return `Please create / update the Pagination component${targetModuleName ? ' for [' + targetModuleName + ']' : ''} with these specifications:
 - Component: Pagination (./components/Pagination)
 - Pagination Style: paginationStyle="${pgStyle}" (${PAGINATION_STYLES.find(s => s.id === pgStyle)?.label || 'Pills'})
 - Color Scheme: ${S_pagination.name} (${S_pagination.primary})
@@ -740,7 +740,7 @@ Please use the Table component (./components/Table) with the props and cell form
   // 3. Button Prompt & JSX
   const compiledButtonPrompt = useMemo(() => {
     const iconDesc = btnIconKey !== 'none' ? `Icon "${ICONS_MAP[btnIconKey]}" next to text` : 'No icon';
-    return `Please create / update the Button component for [${targetModuleName}] with these specifications:
+    return `Please create / update the Button component${targetModuleName ? ' for [' + targetModuleName + ']' : ''} with these specifications:
 - Component: Button (./components/Button)
 - Variant: "${btnVariant}"
 - Size: "${btnSize}" (${btnSize === 'sm' ? 'Compact 30px' : btnSize === 'lg' ? 'Large 40px' : 'Standard 35px'})
@@ -770,7 +770,7 @@ Please use the Table component (./components/Table) with the props and cell form
 
   // 4. Card Prompt & JSX
   const compiledCardPrompt = useMemo(() => {
-    return `Please create / update the 3-Part Card component for [${targetModuleName}] with these specifications:
+    return `Please create / update the 3-Part Card component${targetModuleName ? ' for [' + targetModuleName + ']' : ''} with these specifications:
 - Component: Card (./components/Card)
 - Color Scheme: ${S_card.name} (${S_card.primary})
 - Theme Mode: ${isDarkCard ? 'Dark Mode (theme="dark")' : 'Light Mode (theme="light")'}
@@ -806,7 +806,7 @@ Please use the Table component (./components/Table) with the props and cell form
   // 5. Modal Prompt & JSX
   const compiledModalPrompt = useMemo(() => {
     const modalName = MODAL_CHOICES.find(m => m.id === selectedModalChoice)?.name || 'Option 1';
-    return `Please create / update the Modal & Dialog component for [${targetModuleName}] with these specifications:
+    return `Please create / update the Modal & Dialog component${targetModuleName ? ' for [' + targetModuleName + ']' : ''} with these specifications:
 - Component: Modal (./components/Modal)
 - Modal Style: ${modalName} (modalStyle="${selectedModalChoice}")
 - Color Scheme: ${S_modal.name} (${S_modal.primary})
@@ -844,7 +844,7 @@ Please use the Table component (./components/Table) with the props and cell form
     const styleObj = ALERT_STYLES.find(s => s.id === alertStyleChoice) || ALERT_STYLES[0];
     const sizeDesc = { xs: 'Extra Small / Ala-Toast Pill (0.70rem)', sm: 'Small (0.74rem)', md: 'Standard (0.78rem)', lg: 'Spacious Banner (0.86rem)' }[alertSize] || 'Toast';
 
-    return `Please create / update the Alert, Notification Banner & Toast component for [${targetModuleName}] with these specifications:
+    return `Please create / update the Alert, Notification Banner & Toast component${targetModuleName ? ' for [' + targetModuleName + ']' : ''} with these specifications:
 - Component: Alert (./components/Alert)
 - Layout / Style: alertStyle="${alertStyleChoice}" (${styleObj.label} - ${styleObj.desc})
 - Banner / Toast Size: size="${alertSize}" (${sizeDesc})
@@ -877,7 +877,7 @@ Please use the Table component (./components/Table) with the props and cell form
 
   // 7. Sidebar Prompt & JSX
   const compiledSidebarPrompt = useMemo(() => {
-    return `Please create / update the Sidebar Navigation component for [${targetModuleName}]:
+    return `Please create / update the Sidebar Navigation component${targetModuleName ? ' for [' + targetModuleName + ']' : ''}:
 - Component: Sidebar (./components/Sidebar)
 - Color Scheme: ${S_sidebar.name} (${S_sidebar.primary})
 - Theme Mode: ${isDarkSidebar ? 'Dark Mode (theme="dark")' : 'Light Mode (theme="light")'}
@@ -893,7 +893,7 @@ Please use the Table component (./components/Table) with the props and cell form
 
   // 8. Footer Prompt & JSX
   const compiledFooterPrompt = useMemo(() => {
-    return `Please create / update the System Footer component (./components/Footer) for [${targetModuleName}]:
+    return `Please create / update the System Footer component (./components/Footer)${targetModuleName ? ' for [' + targetModuleName + ']' : ''}:
 - Color Scheme: ${S_footer.name} (${S_footer.primary})
 - Theme Mode: ${isDarkFooter ? 'Dark Mode (theme="dark")' : 'Light Mode (theme="light")'}`;
   }, [targetModuleName, S_footer, isDarkFooter]);
