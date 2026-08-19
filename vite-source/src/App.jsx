@@ -2189,7 +2189,7 @@ Please use the Table component (./components/Table) with the props and cell form
                       boxShadow: '0 1px 4px rgba(0,0,0,0.15)',
                     }}
                   >
-                    {'👁️ Preview AI Prompt'}
+                    {'Preview AI Prompt'}
                   </button>
 
                   {/* Copy JSX */}
